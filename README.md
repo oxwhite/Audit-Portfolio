@@ -11,7 +11,7 @@ You can reach me out via [twitter](https://x.com/oxwhite25)
 
 | Platform   | Contest         | Date       | Rank | Findings | Report                |
 |------------|-----------------|------------|------|----------|-----------------------|
-| Codearena  | K2              | May 2026   | #25   | 3H-9M    | [Link](https://code4rena.com/reports/2026-04-k2)|
+| Codearena  | K2              | May 2026   | #13   | 3H-9M    | [Link](https://code4rena.com/reports/2026-04-k2)|
 | Sherlock   | stNXM           | Nov 2025   | #4   | 1H-3M    | [Link](https://audits.sherlock.xyz/contests/1203) |
 | Sherlock   | Rova            | Feb 2025   | #2   | 1M        | [Link](https://audits.sherlock.xyz/contests/498)  |
 | Sherlock   | vVv Launchpad   | Nov 2024   | #1   | 1H        | [Link](https://audits.sherlock.xyz/contests/647)  |
